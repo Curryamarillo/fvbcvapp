@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">FbcvApp</string>
+    <string name="splash_bienvenidos">Bienvenidos</string>
+
+    <string name="login_titulo">Iniciar sesión</string>
+    <string name="login_usuario">Usuario</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_mostrar">Mostrar</string>
+    <string name="login_ocultar">Ocultar</string>
+    <string name="login_entrar">Entrar</string>
+    <string name="login_titulo_registro">Crear cuenta</string>
+    <string name="login_repetir">Repetir contraseña</string>
+    <string name="login_boton_registro">Registrarse</string>
+    <string name="login_ir_registro">¿No tienes cuenta? Regístrate</string>
+    <string name="login_ir_login">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="login_no_coinciden">Las contraseñas no coinciden</string>
+
+    <string name="volver">Volver</string>
+    <string name="error_carga">No se pudieron cargar los datos</string>
+    <string name="reintentar">Reintentar</string>
+
+    <string name="home_hola">Hola, %1$s</string>
+    <string name="home_cerrar_sesion">Cerrar sesión</string>
+    <string name="home_agregar">Mi ficha</string>
+
+    <string name="ficha_titulo">Mi ficha</string>
+    <string name="ficha_cambiar_foto">Cambiar foto</string>
+    <string name="ficha_foto">Foto de perfil</string>
+    <string name="ficha_usuario">Usuario</string>
+    <string name="ficha_nombre">Nombre</string>
+    <string name="ficha_apellidos">Apellidos</string>
+    <string name="ficha_email">Email</string>
+    <string name="ficha_telefono">Teléfono</string>
+    <string name="ficha_guardar">Guardar</string>
+    <string name="ficha_guardada">Ficha guardada</string>
+
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_carnet">Carnet</string>
+    <string name="nav_favoritos">Favoritos</string>
+    <string name="nav_notificaciones">Notificaciones</string>
+    <string name="nav_menu">Menú</string>
+    <string name="home_club">Club</string>
+    <string name="home_competiciones">Competiciones</string>
+    <string name="home_directo">Partidos en directo</string>
+
+    <string name="comp_ayuda">Selecciona el tipo, la categoría, la fase y el grupo para acceder a sus datos</string>
+    <string name="comp_tipo">Tipo</string>
+    <string name="comp_categoria">Categoría</string>
+    <string name="comp_fase">Fase</string>
+    <string name="comp_grupo">Grupo</string>
+    <string name="comp_sin_partidos">No hay partidos para esta selección</string>
+
+    <string name="club_buscar">Buscar club</string>
+    <string name="club_vacio">No hay clubes que coincidan</string>
+
+    <string name="club_tab_detalle">Detalle</string>
+    <string name="club_tab_estadistica">Estadística</string>
+    <string name="club_tab_calendario">Calendario</string>
+    <string name="club_contacto">Contacto</string>
+    <string name="club_ficha_equipo">Ficha de equipo</string>
+    <string name="club_equipacion">Equipación</string>
+    <string name="club_camiseta">Camiseta: %1$s</string>
+    <string name="club_pantalones">Pantalones: %1$s</string>
+    <string name="club_grupos">Grupos</string>
+    <string name="club_acciones">Acciones</string>
+    <string name="club_anadir_favorito">Añadir favorito</string>
+    <string name="club_ir_inicio">Ir al inicio</string>
+    <string name="est_jugadores">Jugadores/as</string>
+    <string name="est_partidos">Partidos</string>
+    <string name="est_victorias">Victorias</string>
+    <string name="est_derrotas">Derrotas</string>
+    <string name="est_pf">PF</string>
+    <string name="est_pf_p">PF/P</string>
+    <string name="est_pc">PC</string>
+    <string name="est_pc_p">PC/P</string>
+    <string name="est_t1">T1</string>
+    <string name="est_t2">T2</string>
+    <string name="est_t3">T3</string>
+    <string name="est_col_nombre">Nombre</string>
+    <string name="est_col_pj">PJ</string>
+    <string name="est_col_pts">PTS</string>
+    <string name="est_col_med">MED</string>
+    <string name="est_col_reb">REB</string>
+    <string name="est_col_ast">AST</string>
+    <string name="est_vacio">Todavía no hay estadísticas</string>
+    <string name="cal_vacio">No hay partidos programados</string>
+    <string name="cal_mes_vacio">No hay partidos este mes</string>
+    <string name="cal_mes_anterior">Mes anterior</string>
+    <string name="cal_mes_siguiente">Mes siguiente</string>
+    <string name="cal_jornada">Jornada %1$d</string>
+
+    <string name="directo_etiqueta">EN DIRECTO</string>
+    <string name="directo_vacio">No hay partidos en directo ahora mismo</string>
+    <string name="directo_cuarto">Cuarto %1$d</string>
+    <string name="directo_minuto">Min. %1$d</string>
+</resources>

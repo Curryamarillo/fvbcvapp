@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Escudo genérico (fallback cuando no hay club_<slug>.png). Paleta FBCV. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="256dp"
+    android:height="256dp"
+    android:viewportWidth="256"
+    android:viewportHeight="256">
+    <!-- Escudo -->
+    <path
+        android:fillColor="#1F437B"
+        android:pathData="M128,16 L220,40 L220,120 C220,176 180,214 128,240 C76,214 36,176 36,120 L36,40 Z" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:pathData="M128,28 L208,48 L208,120 C208,170 172,204 128,226 C84,204 48,170 48,120 L48,48 Z" />
+    <!-- Balón -->
+    <path
+        android:fillColor="#E4541A"
+        android:pathData="M82,118 a46,46 0 1,0 92,0 a46,46 0 1,0 -92,0" />
+    <path
+        android:strokeColor="#1F437B"
+        android:strokeWidth="5"
+        android:pathData="M82,118 L174,118 M128,72 L128,164 M98,84 C114,102 114,134 98,152 M158,84 C142,102 142,134 158,152" />
+</vector>
